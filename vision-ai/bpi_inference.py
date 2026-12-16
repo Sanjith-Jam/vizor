@@ -120,7 +120,7 @@ def parse_args():
     parser.add_argument('--events-out', help='Write observed events and HUD warnings to JSONL')
     parser.add_argument('--model-revision', default='rdd2022-yolov8n@acf216a43d796f7910fc854f662c1e9cfa03fc01')
     parser.add_argument('--speedbreaker-model', help='Optional separate speed breaker detector checkpoint')
-    parser.add_argument('--speedbreaker-conf', type=float, default=0.5)
+    parser.add_argument('--speedbreaker-conf', type=float, default=None)
     parser.add_argument('--speak-alerts', action='store_true', help='Speak warnings via installed espeak-ng/espeak')
     return parser.parse_args()
 
@@ -192,6 +192,8 @@ def main():
     pothole_classes = [int(i) for i,name in model.names.items() if str(name).lower() in ('pothole','potholes','d40')]
     speed_model = YOLO(args.speedbreaker_model, task='detect') if args.speedbreaker_model else model
     speed_classes = speedbreaker_classes(speed_model.names)
+    args.speedbreaker_conf, _ = resolve_confidence(
+        args.speedbreaker_conf, args.speedbreaker_model or args.model, default=0.5)
     if not pothole_classes and not speed_classes:
         raise ValueError('Checkpoint must contain a pothole or speed breaker class.')
     if args.speedbreaker_model and not speed_classes:

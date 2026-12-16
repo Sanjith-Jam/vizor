@@ -1,0 +1,231 @@
+{
+  "initial_training": {
+    "weights": "Generated checkpoint: see downloadable training output",
+    "class_names": {
+      "0": "speed_breaker"
+    },
+    "epochs_requested": 30,
+    "epochs_completed": 30,
+    "validation": {
+      "metrics/precision(B)": 0.002348796241926013,
+      "metrics/recall(B)": 0.5714285714285714,
+      "metrics/mAP50(B)": 0.3501009519742344,
+      "metrics/mAP50-95(B)": 0.14079347327103814,
+      "fitness": 0.14079347327103814
+    },
+    "limitation": "Exploratory detector trained on a small, provisionally annotated dataset. Validation is one separate road scene; test is one supplied scene. No real-world reliability claim. Default runtime confidence 0.5 is not calibrated."
+  },
+  "finetuning": {
+    "weights": "Generated checkpoint: see downloadable training output",
+    "class_names": {
+      "0": "speed_breaker"
+    },
+    "epochs_requested": 100,
+    "epochs_completed": 39,
+    "validation": {
+      "metrics/precision(B)": 0.36856126773388326,
+      "metrics/recall(B)": 0.42857142857142855,
+      "metrics/mAP50(B)": 0.3569182484051036,
+      "metrics/mAP50-95(B)": 0.1470583830277093,
+      "fitness": 0.1470583830277093
+    },
+    "limitation": "Exploratory detector trained on a small, provisionally annotated dataset. Validation is one separate road scene; test is one supplied scene. No real-world reliability claim. Default runtime confidence 0.5 is not calibrated."
+  },
+  "calibration_and_test": {
+    "calibrated_conf_threshold": 0.05,
+    "imgsz": 320,
+    "confidence_sweep": [
+      {
+        "conf": 0.05,
+        "tp": 3,
+        "fp": 11,
+        "fn": 4,
+        "precision": 0.21428571428571427,
+        "recall": 0.42857142857142855,
+        "f1": 0.2857142857142857
+      },
+      {
+        "conf": 0.1,
+        "tp": 1,
+        "fp": 1,
+        "fn": 6,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.22222222222222224
+      },
+      {
+        "conf": 0.15,
+        "tp": 1,
+        "fp": 1,
+        "fn": 6,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.22222222222222224
+      },
+      {
+        "conf": 0.2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      },
+      {
+        "conf": 0.25,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      },
+      {
+        "conf": 0.3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      },
+      {
+        "conf": 0.35,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      },
+      {
+        "conf": 0.4,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      },
+      {
+        "conf": 0.45,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.55,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.6,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.65,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.7,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.75,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.8,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.85,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.9,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "conf": 0.95,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      }
+    ],
+    "validation_at_selected_conf": {
+      "conf": 0.05,
+      "tp": 3,
+      "fp": 11,
+      "fn": 4,
+      "precision": 0.21428571428571427,
+      "recall": 0.42857142857142855,
+      "f1": 0.2857142857142857
+    },
+    "test_at_selected_conf": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "matching": "One-to-one matching at IoU >= 0.5; duplicates are false positives",
+    "limitation": "Only 7 validation frames from one scene and 1 test image. Provisional labels; insufficient for deployment."
+  },
+  "checkpoint_sha256": "5341eb45a77fcfe6809aaf0a90e1c28df99f0d6ce4314e83093fcaf66e97462d"
+}
