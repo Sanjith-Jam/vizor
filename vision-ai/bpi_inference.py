@@ -305,6 +305,10 @@ def main():
             lane_min_x = int(w * args.lane_margin)
             lane_max_x = int(w * (1.0 - args.lane_margin))
 
+            if ser is None and args.serial_port and time.time()-last_serial_reconnect_attempt > SERIAL_RECONNECT_INTERVAL:
+                last_serial_reconnect_attempt = time.time()
+                ser = init_serial(args.serial_port, args.baudrate)
+
             # Speed breaker warnings have their own class filter and consensus.
             speed_results = speed_model.predict(source=frame, conf=args.speedbreaker_conf,
                 iou=args.iou, imgsz=args.imgsz, classes=speed_classes, verbose=False) if speed_classes else []
@@ -403,8 +407,8 @@ def main():
                 cv2.line(frame, (lane_min_x, 0), (lane_min_x, h), (0, 255, 0), 2)
                 cv2.line(frame, (lane_max_x, 0), (lane_max_x, h), (0, 255, 0), 2)
 
-                status_text = "POTHOLE" if hazard_detected else "NO DETECTION"
-                status_color = (0, 0, 255) if hazard_detected else (0, 255, 0)
+                status_text = "ALERT: SPEED BREAKER AHEAD" if speed_detected else ("POTHOLE" if hazard_detected else "NO DETECTION")
+                status_color = (0, 0, 255) if hazard_detected or speed_detected else (0, 255, 0)
                 cv2.putText(frame, status_text, (20, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.0, status_color, 2)
 
 
