@@ -1,0 +1,471 @@
+[
+  {
+    "file": "mendeley_image11.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.46,
+        1,
+        0.52
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image13.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.38,
+        1,
+        0.41
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image15.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.45,
+        1,
+        0.49
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image17.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.28,
+        0.4,
+        1,
+        0.43
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image19.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.17,
+        0.43,
+        1,
+        0.47
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image20.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.16,
+        0.43,
+        1,
+        0.47
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image22.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.26,
+        0.39,
+        0.93,
+        0.41
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image24.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.23,
+        0.39,
+        0.98,
+        0.41
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image26.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.2,
+        0.39,
+        1,
+        0.42
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image28.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.18,
+        0.4,
+        1,
+        0.43
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image2.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image31.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.04,
+        0.44,
+        0.91,
+        0.47
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image33.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.01,
+        0.32,
+        0.89,
+        0.35
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image35.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.42,
+        1,
+        0.46
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image37.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0.01,
+        0.41,
+        1,
+        0.45
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image39.jpg",
+    "split": "train",
+    "group": "mendeley-road1",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.49,
+        1,
+        0.54
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image40.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0.21,
+        0.31,
+        0.88,
+        0.34
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image42.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0.13,
+        0.35,
+        0.98,
+        0.38
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image44.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0.05,
+        0.39,
+        1,
+        0.43
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image46.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0.01,
+        0.4,
+        1,
+        0.44
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image4.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image51.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0.06,
+        0.46,
+        1,
+        0.5
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image53.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.45,
+        1,
+        0.5
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image55.jpg",
+    "split": "val",
+    "group": "mendeley-road2",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.45,
+        1,
+        0.5
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "mendeley_image57.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image59.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image60.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image62.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image64.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image68.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image6.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image71.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image73.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image75.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image77.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "mendeley_image8.jpg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "user_01.jpeg",
+    "split": "train",
+    "group": "user_01.jpeg",
+    "boxes_xyxy_normalized": [
+      [
+        0.23,
+        0.05,
+        0.6,
+        1
+      ],
+      [
+        0.58,
+        0.05,
+        0.91,
+        1
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "user_02.jpeg",
+    "split": "train",
+    "group": "user_02.jpeg",
+    "boxes_xyxy_normalized": [
+      [
+        0.13,
+        0.39,
+        0.82,
+        1
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "user_03.jpeg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "user_04.jpeg",
+    "split": "train",
+    "group": "user_04.jpeg",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.49,
+        1,
+        0.71
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "user_05.jpeg",
+    "split": "train",
+    "group": "user_05.jpeg",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.5,
+        1,
+        0.96
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "user_06.jpeg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  },
+  {
+    "file": "user_07.jpeg",
+    "split": "test",
+    "group": "user_07.jpeg",
+    "boxes_xyxy_normalized": [
+      [
+        0,
+        0.23,
+        1,
+        0.91
+      ]
+    ],
+    "annotation_status": "provisional manual visual annotation; expert review recommended"
+  },
+  {
+    "file": "user_08.jpeg",
+    "split": "review",
+    "reason": "Ambiguous/occluded feature, duplicate scene or not annotated; excluded from training and metrics"
+  }
+]
