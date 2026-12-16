@@ -1,0 +1,9 @@
+filelock==4.6.1
+fsspec==2026.9.0
+polars==2.2.0
+polars-runtime-32==2.2.0
+setuptools==84.2.1
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.3.228
+ultralytics-thop==2.2.5

@@ -14,6 +14,7 @@ The APK supports Android 7+ on ARM64 devices. Downloads require access to this p
 - [Hardware](docs/HARDWARE.md) — Banana Pi, Wi-Fi changes, SIM7600X and remaining wiring checks.
 - [Architecture](docs/ARCHITECTURE.md) — data ownership, queue and device protocols.
 - [Verification and remaining work](docs/VERIFICATION.md).
+- [Speed breaker training and camera alerts](docs/SPEEDBREAKER_TRAINING.md).
 - [Model evaluation](docs/MODEL_EVALUATION.md) and [pinned assets/licenses](vision-ai/model_assets/README.md).
 
 ## Project layout

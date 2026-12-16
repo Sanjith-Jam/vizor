@@ -19,6 +19,7 @@ except ImportError:
 
 from ultralytics import YOLO
 from edge_link import EdgeLink, parse_imu
+from speedbreaker_alert import MESSAGE, SpeedbreakerAlert, speedbreaker_classes, speak_warning
 import threading
 import subprocess
 from datetime import datetime, timezone
@@ -118,6 +119,9 @@ def parse_args():
     parser.add_argument('--outbox', default='vizor-outbox.sqlite3')
     parser.add_argument('--events-out', help='Write observed events and HUD warnings to JSONL')
     parser.add_argument('--model-revision', default='rdd2022-yolov8n@acf216a43d796f7910fc854f662c1e9cfa03fc01')
+    parser.add_argument('--speedbreaker-model', help='Optional separate speed breaker detector checkpoint')
+    parser.add_argument('--speedbreaker-conf', type=float, default=None)
+    parser.add_argument('--speak-alerts', action='store_true', help='Speak warnings via installed espeak-ng/espeak')
     return parser.parse_args()
 
 NETWORK_SOURCE_PREFIXES = ("http://", "https://", "rtsp://", "tcp://", "udp://")
@@ -186,8 +190,15 @@ def main():
     print(f"[INFO] Loading model from: {args.model}")
     model = YOLO(args.model, task="detect")
     pothole_classes = [int(i) for i,name in model.names.items() if str(name).lower() in ('pothole','potholes','d40')]
-    if not pothole_classes:
-        raise ValueError('This checkpoint has no pothole class. Use pothole-trained weights.')
+    speed_model = YOLO(args.speedbreaker_model, task='detect') if args.speedbreaker_model else model
+    speed_classes = speedbreaker_classes(speed_model.names)
+    args.speedbreaker_conf, _ = resolve_confidence(
+        args.speedbreaker_conf, args.speedbreaker_model or args.model, default=0.5)
+    if not pothole_classes and not speed_classes:
+        raise ValueError('Checkpoint must contain a pothole or speed breaker class.')
+    if args.speedbreaker_model and not speed_classes:
+        raise ValueError('The speed breaker checkpoint has no recognized speed breaker class.')
+    speed_alert = SpeedbreakerAlert(args.consensus_frames, args.consensus_hits)
     link = EdgeLink(args.outbox)
     gps_state = {}
     gps_process = None
@@ -294,8 +305,34 @@ def main():
             lane_min_x = int(w * args.lane_margin)
             lane_max_x = int(w * (1.0 - args.lane_margin))
 
+            if ser is None and args.serial_port and time.time()-last_serial_reconnect_attempt > SERIAL_RECONNECT_INTERVAL:
+                last_serial_reconnect_attempt = time.time()
+                ser = init_serial(args.serial_port, args.baudrate)
+
+            # Speed breaker warnings have their own class filter and consensus.
+            speed_results = speed_model.predict(source=frame, conf=args.speedbreaker_conf,
+                iou=args.iou, imgsz=args.imgsz, classes=speed_classes, verbose=False) if speed_classes else []
+            speed_detected = any(
+                lane_min_x <= float((box.xyxy[0][0]+box.xyxy[0][2])/2) <= lane_max_x
+                and float((box.xyxy[0][2]-box.xyxy[0][0])*(box.xyxy[0][3]-box.xyxy[0][1])) >= args.area_threshold
+                for result in speed_results for box in result.boxes)
+            if speed_alert.update(speed_detected, time.monotonic()):
+                print(MESSAGE)
+                if args.speak_alerts:
+                    speak_warning()
+                if events_file:
+                    events_file.write(json.dumps({'hud': {'warning': 'SPEED_BREAKER', 'message': MESSAGE,
+                        'navigation': 'preserved'}, 'source': 'vision', 'frame': frame_count})+'\n')
+                    events_file.flush()
+                if ser:
+                    try:
+                        ser.write(b'SPEED_BREAKER_ALERT:CENTER\n')
+                    except Exception:
+                        ser.close()
+                        ser = None
+
             # Run inference
-            results = model.predict(source=frame, conf=args.conf, iou=args.iou, imgsz=args.imgsz, classes=pothole_classes, verbose=False)
+            results = model.predict(source=frame, conf=args.conf, iou=args.iou, imgsz=args.imgsz, classes=pothole_classes, verbose=False) if pothole_classes else []
 
             hazard_detected = False
             max_hazard_area = 0
@@ -370,8 +407,8 @@ def main():
                 cv2.line(frame, (lane_min_x, 0), (lane_min_x, h), (0, 255, 0), 2)
                 cv2.line(frame, (lane_max_x, 0), (lane_max_x, h), (0, 255, 0), 2)
 
-                status_text = "POTHOLE" if hazard_detected else "NO DETECTION"
-                status_color = (0, 0, 255) if hazard_detected else (0, 255, 0)
+                status_text = "ALERT: SPEED BREAKER AHEAD" if speed_detected else ("POTHOLE" if hazard_detected else "NO DETECTION")
+                status_color = (0, 0, 255) if hazard_detected or speed_detected else (0, 255, 0)
                 cv2.putText(frame, status_text, (20, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.0, status_color, 2)
 
 

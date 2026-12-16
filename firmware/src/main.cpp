@@ -64,6 +64,7 @@ uint16_t currentTurnDistance = 0;
 
 // Vision Hazard State (from Banana Pi M4)
 bool visionAlertActive = false;
+bool visionSpeedbreaker = false;
 unsigned long visionAlertStartTime = 0;
 AvoidanceDirection currentAvoidanceDirection = AvoidanceDirection::CENTER;
 
@@ -394,7 +395,8 @@ void renderHUD(NavigationDirection direction, uint16_t distanceMeters) {
     if (visionAlertActive) {
         display.setTextSize(1);
         display.setCursor(0,0);
-        display.print(F("! POTHOLE AHEAD"));
+        display.print(visionSpeedbreaker ? F("ALERT: SPEED BREAKER") : F("! POTHOLE AHEAD"));
+        if (visionSpeedbreaker) { display.setCursor(0,10); display.print(F("AHEAD")); }
         drawDirectionArrow(direction, 8, 21, 27);
         display.setCursor(46,24);
         display.print(navigationLabel(direction));
@@ -528,7 +530,8 @@ void loop() {
     while (BpiSerial.available()) {
         String line = BpiSerial.readStringUntil('\n');
         line.trim();
-        if (line.startsWith("POTHOLE_ALERT")) {
+        if (line.startsWith("POTHOLE_ALERT:") || line.startsWith("SPEED_BREAKER_ALERT:")) {
+            visionSpeedbreaker = line.startsWith("SPEED_BREAKER_ALERT:");
             Serial.println("Vision Alert from Banana Pi M4: " + line);
             if (line.startsWith("POTHOLE_ALERT:LEFT:")) {
                 currentAvoidanceDirection = AvoidanceDirection::LEFT;

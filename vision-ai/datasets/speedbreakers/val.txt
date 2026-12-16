@@ -1,0 +1,7 @@
+./images/mendeley_image40.jpg
+./images/mendeley_image42.jpg
+./images/mendeley_image44.jpg
+./images/mendeley_image46.jpg
+./images/mendeley_image51.jpg
+./images/mendeley_image53.jpg
+./images/mendeley_image55.jpg

@@ -1,0 +1,454 @@
+[
+  {
+    "file": "mendeley_image11.jpg",
+    "source_file": "image11.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/c199687d-0cb6-4383-ae63-6783966ce9ac/file_downloaded",
+    "source_sha256": "d92dbb6e94f744ca5deefc46718ce57c9813a61eac8cf50dc60a3447ffee3b00",
+    "stored_sha256": "361b15166b3caf072e1c07e4ae2aad7b7dde0dc9d95b4c3d041e06dd4d7cd771",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image13.jpg",
+    "source_file": "image13.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/c8bff119-6208-4bf8-9b96-81d60aa1d7fa/file_downloaded",
+    "source_sha256": "74fdc6fae41a7c5ce458bd42ae36564f4e8fb2991a405572da53c192f415c850",
+    "stored_sha256": "f2a4e4942fd63f38f83c4dafeb0e855dfeff7b011f2d2cb36a04cac3577ae762",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image15.jpg",
+    "source_file": "image15.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/f1a6c98a-3202-4274-8cb7-e8c02948fa80/file_downloaded",
+    "source_sha256": "a3564f4a2f565818184401b384125cbc5b5eced438ccf08f7648996cc5c068f8",
+    "stored_sha256": "39881172891e248a40d2670cb1cc3756a2b4234985f10dbbd5113657bea4ed2f",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image17.jpg",
+    "source_file": "image17.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/1d9c4517-7cf0-433a-b92b-6fd0655bad82/file_downloaded",
+    "source_sha256": "0e4e38efe26853b22537dece830532c9df99052f70af07c912c6bb14dcfbe72f",
+    "stored_sha256": "738f1f9318846a245f71dafe84712de294ac2b4de474d716857e5808f93442d8",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image19.jpg",
+    "source_file": "image19.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/577b7269-7387-468a-9312-8bf90274b47d/file_downloaded",
+    "source_sha256": "ff3283b4921aabf1c733b1f8dcccab5a7db4e7c3537cfad1f4f629ef1177a3ce",
+    "stored_sha256": "e2cffd019af5a724e20718ea4ff4343685bc2a2c1f39495e454cc11fd177fdc6",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image20.jpg",
+    "source_file": "image20.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/d94c049c-2865-412f-908d-f73b192a8984/file_downloaded",
+    "source_sha256": "f356262d279b48fd3fd0ed071ce2380903167f80bd9a758a795d214cd541a373",
+    "stored_sha256": "07d47b31e289817305f45635a94efe7eac969bd9b8aa4cb2b222d16407640aca",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image22.jpg",
+    "source_file": "image22.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/e1b2bda5-1061-4064-92a3-14220f395410/file_downloaded",
+    "source_sha256": "cfdaf6e6a2bed8aa2f80d9ba589acf2e4bdf4e9617c87d92011fa59b3ef517ac",
+    "stored_sha256": "5f589c88693396da69b8638a60c4e34fb9755d0c240e71fc340e2ed9c8e3c532",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image24.jpg",
+    "source_file": "image24.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/2e01b661-d156-4a6f-b04a-04062f96e118/file_downloaded",
+    "source_sha256": "d87eea69ba5af2b930f460dc573912197284ea8a4097c0d8a837bcb13e4ba77f",
+    "stored_sha256": "9c1596b0c388142d0fe69a2be8e1efde9277dbbd20ea7e2e647eca1166acda08",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image26.jpg",
+    "source_file": "image26.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/60680443-f966-47bb-b486-6932fe3e2ee9/file_downloaded",
+    "source_sha256": "2af4ec0333730f56e4e3a62d0458820275b23cab76579e59c9c9a70ddb270027",
+    "stored_sha256": "e3298249560eed79d5804c24f88b414e3028891c15fd06287e255e4ec264f587",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image28.jpg",
+    "source_file": "image28.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/2e9a1dd6-eee7-4735-8517-52a90ade7322/file_downloaded",
+    "source_sha256": "89390c8fd19fd7041d300206207daa1c6e6b9d68c0f6bbc78c6a6e34bb269722",
+    "stored_sha256": "b5f6b1a0a932980e0d6fdd64d4c700cbc49ac0b55b0c5f9fc2eb908d74b63204",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image2.jpg",
+    "source_file": "image2.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/698b3714-d124-4e3e-9939-6b6b6e54e389/file_downloaded",
+    "source_sha256": "4c03bf70ad1b149959423354d3e608be121217f3a0180cf00c26a82334a6d0ad",
+    "stored_sha256": "8ca80ed9403fee664ac62d803f6f1b2080cf8958878b3e8bca272c233fb550aa",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image31.jpg",
+    "source_file": "image31.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/1b47d4d1-f606-4780-9e18-b3b31abfd0f8/file_downloaded",
+    "source_sha256": "daaf8dac2e916be3c928bdd93414807d1ea41f00bd7fabb208f8e425dbebdff2",
+    "stored_sha256": "a5ff2026b06ef8c264093fefaa533ad07af4a861161edcf7c6f5f00cd947414b",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image33.jpg",
+    "source_file": "image33.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/9eb60a41-4dcc-4823-9725-2da4cc5d1386/file_downloaded",
+    "source_sha256": "451db89372f243fd84b2707ac282aa70e914c6c9031321c289b5e36da855915b",
+    "stored_sha256": "9b1aee4a82c21edf44ec3965320f4758851aebc51a0251ef5b86e01ec284fdc4",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image35.jpg",
+    "source_file": "image35.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/570e0339-09d4-4e4f-a5b9-053a5b1f892b/file_downloaded",
+    "source_sha256": "b7a660f65e6eb4e505ee234f9c6f4162eefdd283bd9c2228e6f4ca5d72834e70",
+    "stored_sha256": "2c490354197879df39842dec4a5543d9b7ce2145b2210494bbad5f42b303d5d2",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image37.jpg",
+    "source_file": "image37.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/a77b8c76-f407-477e-b53b-1d225baa53b3/file_downloaded",
+    "source_sha256": "2b60ccd9b756abce28aaed9b2c35dfe605ced3cd5e5b5cd4fb2f1415621aa2d9",
+    "stored_sha256": "71d83d35f20792f4eec7a3ff954a0255efbf43214dd68e8433e041683ee2fa93",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image39.jpg",
+    "source_file": "image39.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/f106a72d-218f-437f-801d-b821ee3ff04b/file_downloaded",
+    "source_sha256": "5379b63f91db7ce228e05c5a85830a0cfcfa52ac1ac54b636854d2144a11518c",
+    "stored_sha256": "44d0a4fbe97f1c90d2847965bf2bbc8e0513cfef574db33f6fb7fe08907a9f0a",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image40.jpg",
+    "source_file": "image40.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/465fd338-10b4-45a6-941d-412d36472af3/file_downloaded",
+    "source_sha256": "86bcda544b80be77dccc3ff99bac6ae167f03d8a218840dcfea56968c9ad8092",
+    "stored_sha256": "3c6b5836ee3eb8fcb7985025e5cebf8f79b496c7de85e43c877d68acc1a466e4",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image42.jpg",
+    "source_file": "image42.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/148e0251-8a14-4625-b8a1-a658b8632def/file_downloaded",
+    "source_sha256": "a45b8f07d1718b6c3bf38ad1da740929b69d04dc43bc881bdaf8fab4732e3ea9",
+    "stored_sha256": "8cbb4474918acbb22fe592fa060a9264c0b3a474ec18c9ce6ffb704be99ce4a3",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image44.jpg",
+    "source_file": "image44.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/c6f1681f-f86b-477d-b11f-c2b52aa6fd9c/file_downloaded",
+    "source_sha256": "c5c584a85bd1a720314c1ebde5c251618ed72425c9c11c0ed6a601222d0b0b17",
+    "stored_sha256": "2dbd2eba8b8c917e85750ef56dc28886b82b897bc0bb2ba7b79cb6d688cd61c1",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image46.jpg",
+    "source_file": "image46.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/f53fb30b-85d4-49da-950d-343c176fa295/file_downloaded",
+    "source_sha256": "7d3b1fedd9a4ae7da3dd9783e98c2a0505ed4b8cf96bddc46138b1e5978038e3",
+    "stored_sha256": "883e9e59cc8999400ad84b2125779365cbbacb247188149e0caa8ad26f6feb54",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image4.jpg",
+    "source_file": "image4.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/71c6327d-e61a-47c2-9d36-a0c497e55fb0/file_downloaded",
+    "source_sha256": "e237cb6f443ad6b256254e178c48bbcf3153324910dd0087106caa7d4d4ac654",
+    "stored_sha256": "1b988d754791a7903c5729c5d9cb74d0fd1438ae6a8ebd40afc9d2e1eb548ea4",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image51.jpg",
+    "source_file": "image51.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/3a883e5a-ffa9-4868-bacf-fd700f3fa690/file_downloaded",
+    "source_sha256": "ff2d9f568b9b1136b3d6157498329583c3e58aff96d07aedfc9888a875d504f0",
+    "stored_sha256": "9e8d40c0f7412bb0243dbb24cb016dfa98bb79cf2341bb573cd7b7c306c8b12f",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image53.jpg",
+    "source_file": "image53.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/45969012-f518-4923-a66d-5dba09db5bef/file_downloaded",
+    "source_sha256": "cdba33240f2169c603c7f5a2f1beecfd2837c928beeb1e151e928eaaf555d17a",
+    "stored_sha256": "a098d628006691fdd322f5219ce2d46fa8ab96b2543a7d2169db7243dc39ad2c",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image55.jpg",
+    "source_file": "image55.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/7c043710-112c-4b97-93e6-e0673ce1563f/file_downloaded",
+    "source_sha256": "df22dd0f37320583d9b36892efae551fcb2384f0cb209b508c5b17e205420d5f",
+    "stored_sha256": "8d48d076aaf4942473bd00090a8fcbb2d951acbf78d7cfb1fe405213a0ddf1d0",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image57.jpg",
+    "source_file": "image57.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/a0f110f9-8ada-4d2b-ae33-92f8c4e0569d/file_downloaded",
+    "source_sha256": "87716a89c0c1702d178c79c90fd647ed12284cd1e4b00a31614188af1a2ad246",
+    "stored_sha256": "8e6984e10546a28c71702879fc4a38affc598fcb3d1af1d11041ad86c710a301",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image59.jpg",
+    "source_file": "image59.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/24bc0f4e-fcc7-49c2-acda-cb11f6766cb5/file_downloaded",
+    "source_sha256": "3c368ebafb32cb21a005c0fb2ffa5fa2f2183756c4c496127adf156f54e28e04",
+    "stored_sha256": "716c984c5e08d55e2d7a6438a7547bf630e2d071265ec017bcbfa3044e816121",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image60.jpg",
+    "source_file": "image60.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/1d1eeba1-61b3-48b3-80ec-c779c7f1add2/file_downloaded",
+    "source_sha256": "d29a0ece1e70f19d9cdd877dd31d6daac4dd6e3171506750fc373f44bd097685",
+    "stored_sha256": "1f7c343b91351f12b38b09c0f75a063f47bd38b335485fe0a5d75abce4894a82",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image62.jpg",
+    "source_file": "image62.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/cc8f02a0-ef1b-49aa-b34c-cce10c0c097f/file_downloaded",
+    "source_sha256": "93c9328f407102da5980ccca3b9fb82deeae2c18f7289c09009c7fc73f93c20a",
+    "stored_sha256": "214d7cea5d72f4b6325ce269ceca4d81742789c2d89838fb6ef2dfef21bc1563",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image64.jpg",
+    "source_file": "image64.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/07f0fa3c-9ca6-48e4-8c4d-fa6db13c77cf/file_downloaded",
+    "source_sha256": "7475a8d890c28bb518b1319f944ce119158be4e8c0723cc34ac8120b0885399a",
+    "stored_sha256": "82891092dad40dc63164d709a1de5ae7426e9154e84ef9c66174b3754902239f",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image68.jpg",
+    "source_file": "image68.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/36903274-6d04-4901-9390-839bcfe2d0b1/file_downloaded",
+    "source_sha256": "7f7ba155405a35f9b65531e119057c0e243912f820c6a568fd74465e6340838b",
+    "stored_sha256": "c0f1f3371c3f34203db121ae3b11abf66bc3ae083a5b835791a0d3064cc0a1ea",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image6.jpg",
+    "source_file": "image6.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/61194121-4216-44ff-9ae2-8621604943b7/file_downloaded",
+    "source_sha256": "9acf3f39e08bc9e7bbc389d79180d0b184a4cb7e08f0b1f6f6cdf71242613ab0",
+    "stored_sha256": "4f189a7824cb805e9d0831614e90c66eb1ea6e9214e4e885adfa404fd1e31ffb",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image71.jpg",
+    "source_file": "image71.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/8af04b73-db14-47b7-b474-c9daa4021887/file_downloaded",
+    "source_sha256": "f398c008d1669cfa24aa553c406f3ec956eeac0401caa82310b5bf6f4fc54213",
+    "stored_sha256": "9378ed9a2102b1478d8e2dc46bcda1030205d903ece7bd6f157b858a8dd20c72",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image73.jpg",
+    "source_file": "image73.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/20e0700f-03c8-4ceb-a1c3-5adb8f8443d2/file_downloaded",
+    "source_sha256": "8ee6bc11035ad3f13d730cf9719c6ef84a0334c3789ccc6f9900a401ecefe345",
+    "stored_sha256": "4e9d67a93dde9ae80550b4547227b6a117759656b152889a9ddcffe1429b62ff",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image75.jpg",
+    "source_file": "image75.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/51d31f5a-839b-45ce-810a-8058fa5a2ca7/file_downloaded",
+    "source_sha256": "249bd34253d501fb279ae4a177d19ab3e24f7d641a5593403053813365da9a43",
+    "stored_sha256": "042cfecfd7d318001d8acc780ad939edf1a430cabb62b3300a0b83169be95113",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image77.jpg",
+    "source_file": "image77.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/cefc43d8-51e8-4fae-a69d-ecc3c9520869/file_downloaded",
+    "source_sha256": "0abf0ad259e2b3b0f7bcb2a5d58a45f43eb8b6465435fce706308355b0e8cc87",
+    "stored_sha256": "a89472b5dd2027d5514a303359b95a2c942aee4621da0eb52a203c0afb222532",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "mendeley_image8.jpg",
+    "source_file": "image8.jpg",
+    "source_url": "https://data.mendeley.com/public-files/datasets/xt5bjdhy5g/files/bf42ab72-c490-4fe1-99c9-cfa388905819/file_downloaded",
+    "source_sha256": "52382f8d46ab79bfe6bd4cc1750b14a88a815efb87200ea9de6c5e02753f5e42",
+    "stored_sha256": "6585b32dc1960cff95cc7c14e8993d0dc9afba22e52dae967a076e8d5f40ad50",
+    "license": "CC BY 4.0",
+    "author": "V S K P VARMA",
+    "dataset": "10.17632/xt5bjdhy5g.1",
+    "modifications": "RGB conversion, resized to maximum 960 pixels, JPEG re-encoding; bounding boxes added by Codex"
+  },
+  {
+    "file": "user_01.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.43 PM.jpeg",
+    "stored_sha256": "e2c3f44671eb460da1e5acabb10236718c5299f4ee9e705bdac71c6d2455cc62",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_02.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.44 PM (1).jpeg",
+    "stored_sha256": "4309a07b7bfb5efbc4ac9c2c4929f65b5a048f3cee2fd6ae188821568c6fee49",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_03.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.44 PM (2).jpeg",
+    "stored_sha256": "3fd84f687a69423d6f61ec09af83641ca9438296c42b391c42ab08dc9499218b",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_04.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.44 PM.jpeg",
+    "stored_sha256": "cea8b74fc4eb28b53a987ae73c6b8a80cd3f8d1353f6780cfd7c6c50f4a677a1",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_05.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.45 PM (1).jpeg",
+    "stored_sha256": "4aebabb1e4eaee07f176a704773aacab0311c92d38b4b9854057913dd4e2f6bf",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_06.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.45 PM.jpeg",
+    "stored_sha256": "251505fe6fd3fac653641fd00f2d843d836c9544e1c1545b79e0b4f345a4cb99",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_07.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.46 PM (1).jpeg",
+    "stored_sha256": "44f50331a229a7ca47c347b472b90fcab14d2ce2da5cdabde4908e872d46f4c1",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  },
+  {
+    "file": "user_08.jpeg",
+    "original_filename": "WhatsApp Image 2026-12-16 at 12.01.46 PM.jpeg",
+    "stored_sha256": "4aebabb1e4eaee07f176a704773aacab0311c92d38b4b9854057913dd4e2f6bf",
+    "source": "user supplied",
+    "license": "Original rights retained; user requested inclusion; original web author/license unknown"
+  }
+]

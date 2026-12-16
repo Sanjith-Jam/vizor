@@ -53,6 +53,7 @@ Thumbs.db
 *.log
 *.tmp
 *.part
+/vision-ai/datasets/speedbreakers/*.cache
 *.orig.*
 *.kicad_pcb-bak
 *.kicad_prl
